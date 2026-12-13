@@ -9,5 +9,8 @@ interface UserApiService {
     suspend fun postRegister(
         @Body dataRegister: DataRegister
     ): retrofit2.Response<Void>
-
+    @POST("login")
+    suspend fun postLogin(
+        @Body dataLogin: LoginRequest
+    ): retrofit2.Response<LoginRequest>
 }
