@@ -24,4 +24,10 @@ interface ProductApiService {
         @Path("id_product") id_product: Int
     ): Response<ProductDetailResponse>
 
+    // Menambahkan produk baru
+    @POST("products")
+    suspend fun postProduct(
+        @Body dataProduct: ProductRequest
+    ): Response<Void>
+
 }
