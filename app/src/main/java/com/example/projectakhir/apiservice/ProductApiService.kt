@@ -17,4 +17,11 @@ interface ProductApiService {
     // Mengambil seluruh produk
     @GET("products")
     suspend fun getProduct(): Response<ProductResponse>
+
+    // Mengambil detail produk berdasarkan ID
+    @GET("products/{id_product}")
+    suspend fun getProductById(
+        @Path("id_product") id_product: Int
+    ): Response<ProductDetailResponse>
+
 }
