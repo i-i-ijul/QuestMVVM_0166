@@ -17,3 +17,8 @@ data class RedemptionRequest(
     val id_product: Int
 )
 
+@Serializable
+data class UpdateRedemptionStatusRequest(
+    val status: String
+)
+
