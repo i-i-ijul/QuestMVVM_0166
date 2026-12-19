@@ -22,4 +22,10 @@ interface SleepApiService {
     suspend fun getSleepById(
         @Path("id_tidur") id_tidur: Int
     ): Response<SleepDetailResponse>
+
+    // Membuat catatan tidur baru
+    @POST("sleep")
+    suspend fun postSleep(
+        @Body dataSleep: SleepRequest
+    ): Response<Void>
 }
