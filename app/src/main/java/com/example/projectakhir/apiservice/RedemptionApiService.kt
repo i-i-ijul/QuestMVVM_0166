@@ -27,4 +27,10 @@ interface RedemptionApiService {
     @GET("redemptions")
     suspend fun getRedemption(): Response<RedemptionResponse>
 
+    // Admin memperbarui status transaksi
+    @PUT("redemptions/{id_transaksi}/status")
+    suspend fun putRedemptionStatus(
+        @Path("id_transaksi") id_transaksi: Int,
+        @Body dataStatus: UpdateRedemptionStatusRequest
+    ): Response<Void>
 }
