@@ -13,3 +13,12 @@ data class DataProduct(
     val stock: Int
 )
 
+@Serializable
+data class ProductRequest(
+    val product_name: String,
+    val description: String,
+    val category: String,
+    val points_required: Int,
+    val stock: Int
+)
+
