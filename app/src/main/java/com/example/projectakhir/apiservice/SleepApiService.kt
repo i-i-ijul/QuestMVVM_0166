@@ -17,4 +17,9 @@ interface SleepApiService {
     suspend fun getSleep(
     ): Response<SleepResponse>
 
+    // Mengambil detail catatan tidur berdasarkan ID
+    @GET("sleep/{id_tidur}")
+    suspend fun getSleepById(
+        @Path("id_tidur") id_tidur: Int
+    ): Response<SleepDetailResponse>
 }
