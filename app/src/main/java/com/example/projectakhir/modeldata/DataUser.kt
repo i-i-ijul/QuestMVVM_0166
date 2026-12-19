@@ -11,3 +11,10 @@ data class DataUser(
     val role: String,
     val total_poin: Int
 )
+
+@Serializable
+data class LoginRequest(
+    val email: String,
+    val password: String
+)
+
