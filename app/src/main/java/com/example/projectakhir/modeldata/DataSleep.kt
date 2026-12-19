@@ -22,3 +22,10 @@ data class SleepRequest(
     val bedtime: String,
     val wake_time: String
 )
+
+@Serializable
+data class SleepResponse(
+    val success: Boolean,
+    val message: String,
+    val data: List<DataSleep>
+)
