@@ -22,4 +22,9 @@ interface RedemptionApiService {
     // User mengambil riwayat penukaran miliknya
     @GET("redemptions/history")
     suspend fun getRedemptionHistory(): Response<RedemptionResponse>
+
+    // Admin mengambil seluruh transaksi
+    @GET("redemptions")
+    suspend fun getRedemption(): Response<RedemptionResponse>
+
 }
