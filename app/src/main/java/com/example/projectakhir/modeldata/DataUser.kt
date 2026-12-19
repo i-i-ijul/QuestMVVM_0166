@@ -25,3 +25,11 @@ data class LoginResponse(
     val user: DataUser
 )
 
+@Serializable
+data class RegisterRequest(
+    val nama: String,
+    val email: String,
+    val password: String
+)
+
+
