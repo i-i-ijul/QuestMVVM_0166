@@ -18,4 +18,8 @@ interface RedemptionApiService {
     suspend fun postRedemption(
         @Body dataRedemption: RedemptionRequest
     ): Response<Void>
+
+    // User mengambil riwayat penukaran miliknya
+    @GET("redemptions/history")
+    suspend fun getRedemptionHistory(): Response<RedemptionResponse>
 }
