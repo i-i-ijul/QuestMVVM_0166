@@ -29,3 +29,9 @@ data class RedemptionResponse(
     val data: List<DataRedemption>
 )
 
+@Serializable
+data class RedemptionDetailResponse(
+    val success: Boolean,
+    val message: String,
+    val data: DataRedemption
+)
