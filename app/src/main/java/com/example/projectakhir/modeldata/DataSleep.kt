@@ -43,3 +43,8 @@ data class UIStateSleep(
     val isEntryValid: Boolean = false
 )
 
+data class DetailSleep(
+    val sleep_date: String = "",
+    val bedtime: String = "",
+    val wake_time: String = ""
+)
